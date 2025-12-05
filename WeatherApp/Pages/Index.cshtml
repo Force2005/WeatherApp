@@ -1,0 +1,444 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Домашняя";
+}
+<!--
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+-->
+<!-- Добавляем секцию для отображения погоды -->
+<div class="weather-container mt-5 text-center">
+    <h2>Погода в вашем городе</h2>
+
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header d-flex justify-content-between align-items-center">
+                    <h5 class="mb-0">Текущая погода</h5>
+                    <button id="refreshWeatherBtn" class="btn btn-sm btn-outline-secondary">
+                        <i class="bi bi-arrow-clockwise"></i> Обновить
+                    </button>
+                </div>
+                <div class="card-body">
+                    <div id="weatherInfo">
+                        <div class="text-center">
+                            <img id="weatherIcon" src="" alt="Weather icon" class="mb-2" style="width: 100px; height: 100px;">
+                            <h3 id="temperature" class="display-4 bold-text"></h3>
+                            <h4 id="weatherDescription"></h4>
+                            <p id="location" class="text-muted"></p>
+                            <div class="row mt-3">
+                                <div class="col">
+                                    <p><i class="bi bi-droplet"></i> Влажность: <span id="humidity"></span>%</p>
+                                </div>
+                                <div class="col">
+                                    <p><i class="bi bi-wind"></i> Ветер: <span id="windSpeed"></span> м/с</p>
+                                </div>
+                            </div>
+                            <div class="row mt-2">
+                                <div class="col">
+                                    <p><i class="bi bi-thermometer"></i> Ощущается как: <span id="feelsLike"></span>°C</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row mt-2">
+                            <div class="col">
+                                <p><i class="bi bi-speedometer2"></i> Давление: <span id="pressure"></span></p>
+                            </div>
+                        </div>
+                        <div class="row mt-2">
+                            <div class="col">
+                                <small id="sunriseSunset" class="text-muted"></small>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="weatherError" class="alert alert-danger d-none mt-3"></div>
+                    <div id="loadingSpinner" class="text-center">
+                        <div class="spinner-border text-primary" role="status">
+                            <span class="visually-hidden">Загрузка...</span>
+                        </div>
+                        <p class="mt-2">Определяем ваше местоположение...</p>
+                    </div>
+                    <div class="mt-3 text-center">
+                        <small class="text-muted d-block mb-2">Используем определение по IP</small>
+                        <button id="useGpsBtn" class="btn btn-outline-primary btn-sm">
+                            <i class="bi bi-geo-alt"></i> Использовать точную геолокацию (GPS)
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css">
+
+@section Scripts {
+    <script>
+        let currentMode = 'ip'; // 'ip', 'gps', 'city'
+        let currentCity = '';
+        document.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const cityFromUrl = urlParams.get('city');
+
+            if (cityFromUrl && cityFromUrl.trim() !== '') {
+                getWeatherByCity(cityFromUrl);
+            } else {
+                getWeatherByIp();
+            }
+        });
+        document.getElementById('refreshWeatherBtn').addEventListener('click', function() {
+            refreshWeather();
+        });
+        document.getElementById('useGpsBtn').addEventListener('click', function() {
+            getWeatherByGps();
+        });
+        function refreshWeather() {
+            switch(currentMode) {
+                case 'city':
+                    if (currentCity) {
+                        getWeatherByCity(currentCity);
+                    } else {
+                        getWeatherByIp();
+                    }
+                    break;
+                case 'gps':
+                    getWeatherByGps();
+                    break;
+                case 'ip':
+                default:
+                    getWeatherByIp();
+                    break;
+            }
+        }
+        async function getWeatherByIp() {
+            showLoading();
+            currentMode = 'ip';
+            currentCity = '';
+
+            try {
+                const response = await fetch('/Index?handler=WeatherByIp');
+
+                if (!response.ok) {
+                    const errorData = await response.json();
+                    throw new Error(errorData.message || errorData.error || 'Ошибка при получении погоды');
+                }
+
+                const weatherData = await response.json();
+                displayWeather(weatherData);
+                updateWeatherSource('Ваше местоположение');
+            } catch (error) {
+                showError(error.message || "Не удалось получить погоду. Проверьте настройки API ключа.");
+                console.error('Ошибка:', error);
+            }
+        }
+        function getWeatherByGps() {
+            showLoading();
+            currentMode = 'gps';
+            currentCity = '';
+
+            if (!navigator.geolocation) {
+                showError("Ваш браузер не поддерживает геолокацию.");
+                return;
+            }
+
+            const options = {
+                enableHighAccuracy: true,
+                timeout: 10000,
+                maximumAge: 0
+            };
+
+            navigator.geolocation.getCurrentPosition(
+                async function(position) {
+                    try {
+                        const lat = position.coords.latitude;
+                        const lon = position.coords.longitude;
+
+                        const response = await fetch(`/Index?handler=Weather&lat=${lat}&lon=${lon}`);
+
+                        if (!response.ok) {
+                            const errorData = await response.json();
+                            throw new Error(errorData.message || errorData.error || 'Ошибка при получении данных о погоде');
+                        }
+
+                        const weatherData = await response.json();
+                        displayWeather(weatherData);
+                        updateWeatherSource('Ваше GPS местоположение');
+                    } catch (error) {
+                        showError(error.message || "Не удалось получить погоду по GPS.");
+                    }
+                },
+                function(error) {
+                    let errorMessage = "Не удалось получить доступ к геолокации: ";
+
+                    switch(error.code) {
+                        case 1:
+                            errorMessage = "Доступ к геолокации запрещен. Используем определение по IP.";
+                            break;
+                        case 2:
+                            errorMessage = "Геолокация недоступна. Используем определение по IP.";
+                            break;
+                        case 3:
+                            errorMessage = "Время ожидания истекло. Используем определение по IP.";
+                            break;
+                        default:
+                            errorMessage = "Ошибка геолокации. Используем определение по IP.";
+                            break;
+                    }
+
+                    showError(errorMessage);
+                    getWeatherByIp();
+                },
+                options
+            );
+        }
+                // получение погоды по городу из лейаута
+        window.getWeatherByCity = async function(city) {
+            if (!city || city.trim() === '') {
+                showError("Пожалуйста, введите название города.");
+                return;
+            }
+
+            showLoading();
+            currentMode = 'city';
+            currentCity = city.trim();
+
+            try {
+                const response = await fetch(`/Index?handler=WeatherByCity&city=${encodeURIComponent(currentCity)}`);
+
+                if (!response.ok) {
+                    const errorData = await response.json();
+                    throw new Error(errorData.message || errorData.error || 'Ошибка при получении погоды');
+                }
+
+                const weatherData = await response.json();
+                displayWeather(weatherData);
+                const url = new URL(window.location);
+                url.searchParams.set('city', currentCity);
+                window.history.pushState({}, '', url);
+            } catch (error) {
+                showError(error.message || "Не удалось получить погоду для указанного города.");
+                console.error('Ошибка:', error);
+
+                // Возвращаемся
+                getWeatherByIp();
+            }
+        };
+
+        // Фишечка
+        function updateWeatherSource(sourceText) {
+            const locationElement = document.getElementById('location');
+            const sourceInfo = document.createElement('small');
+            sourceInfo.className = 'd-block text-muted mt-1';
+            sourceInfo.textContent = `Источник: ${sourceText}`;
+            const existingSource = locationElement.querySelector('.source-info');
+            if (existingSource) {
+                existingSource.remove();
+            }
+
+            sourceInfo.className = 'source-info d-block text-muted mt-1';
+            locationElement.appendChild(sourceInfo);
+        }
+
+        // Фишечка 2
+        function displayWeather(data) {
+            if (!data || data.cod !== 200) {
+                showError("Не удалось получить данные о погоде.");
+                return;
+            }
+
+            const tempElement = document.getElementById('temperature');
+            if (data.main?.temp) {
+                tempElement.textContent = Math.round(data.main.temp) + "°C";
+                tempElement.style.color = getTemperatureColor(data.main.temp);
+            }
+
+            const feelsLikeElement = document.getElementById('feelsLike');
+            if (data.main?.feels_like) {
+                feelsLikeElement.textContent = Math.round(data.main.feels_like);
+            }
+
+            const descElement = document.getElementById('weatherDescription');
+            if (data.weather?.[0]?.description) {
+                descElement.textContent = data.weather[0].description.charAt(0).toUpperCase() +
+                                         data.weather[0].description.slice(1);
+            }
+
+            const locationElement = document.getElementById('location');
+            locationElement.innerHTML = ''; // чистим чистим чистим
+
+            if (data.name) {
+                const locationText = document.createElement('span');
+                locationText.textContent = data.name;
+                locationElement.appendChild(locationText);
+
+                // опа флажочки
+                if (data.sys?.country) {
+                    const countryCode = data.sys.country.toLowerCase();
+                    const countryContainer = document.createElement('span');
+                    countryContainer.className = 'text-muted ms-2';
+                    const countryText = document.createElement('span');
+                    countryText.textContent = data.sys.country;
+                    countryContainer.appendChild(countryText);
+                    const flagImg = document.createElement('img');
+                    flagImg.className = 'country-flag';
+                    flagImg.src = `/flags/${countryCode}.png`;
+                    flagImg.alt = `Флаг ${data.sys.country}`;
+                    flagImg.title = `Флаг ${data.sys.country}`;
+                    flagImg.onerror = function() {
+                        this.src = '/flags/_unknown.png';
+                        this.onerror = function() {
+                            this.style.display = 'none';
+                        };
+                    };
+                    countryContainer.appendChild(flagImg);
+
+                    locationElement.appendChild(countryContainer);
+                }
+
+                const now = new Date();
+                const updateTime = document.createElement('small');
+                updateTime.className = 'd-block text-muted mt-1';
+                updateTime.textContent = 'Обновлено: ' + now.toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+                locationElement.appendChild(updateTime);
+            }
+
+            const humidityElement = document.getElementById('humidity');
+            if (data.main?.humidity) {
+                humidityElement.textContent = data.main.humidity;
+            }
+
+            const windElement = document.getElementById('windSpeed');
+            if (data.wind?.speed) {
+                windElement.textContent = data.wind.speed;
+            }
+
+            const pressureElement = document.getElementById('pressure');
+            if (data.main?.pressure) {
+                pressureElement.textContent = Math.round(data.main.pressure * 0.750062) + ' мм рт.ст.';
+            }
+
+            const cloudinessElement = document.getElementById('cloudiness');
+            if (data.clouds?.all && cloudinessElement) {
+                cloudinessElement.textContent = data.clouds.all;
+            }
+
+            const iconElement = document.getElementById('weatherIcon');
+            if (data.weather?.[0]?.icon) {
+                const iconCode = data.weather[0].icon;
+                iconElement.src = 'https://openweathermap.org/img/wn/' + iconCode + '@@2x.png';
+                iconElement.alt = data.weather[0].description || 'Иконка погоды';
+                iconElement.style.display = 'block';
+                iconElement.onerror = function() {
+
+                    this.src = 'https://openweathermap.org/img/wn/01d@@2x.png';
+                };
+            }
+
+
+            const sunriseSunsetElement = document.getElementById('sunriseSunset');
+            if (data.sys?.sunrise && data.sys?.sunset && sunriseSunsetElement) {
+                const sunriseTime = new Date(data.sys.sunrise * 1000).toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+                const sunsetTime = new Date(data.sys.sunset * 1000).toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+                sunriseSunsetElement.textContent = `Восход: ${sunriseTime}, Закат: ${sunsetTime}`;
+            }
+
+            document.getElementById('weatherInfo').style.display = 'block';
+            document.getElementById('loadingSpinner').classList.add('d-none');
+            document.getElementById('weatherError').classList.add('d-none');
+
+            if (data.name && data.sys?.country) {
+                document.title = `Погода в ${data.name} (${data.sys.country}) - WeatherApp`;
+            } else if (data.name) {
+                document.title = `Погода в ${data.name} - WeatherApp`;
+            }
+        }
+
+        function getTemperatureColor(temp) {
+            if (temp < 0) return '#1E90FF'; // Синий 
+            if (temp < 10) return '#4169E1'; // Голубой 
+            if (temp < 20) return '#32CD32'; // Зеленый 
+            if (temp < 30) return '#FFA500'; // Оранжевый 
+            return '#FF4500'; // Красный 
+        }
+
+        // прочий хлам
+        function showLoading() {
+            document.getElementById('weatherInfo').style.display = 'none';
+            document.getElementById('loadingSpinner').classList.remove('d-none');
+            document.getElementById('weatherError').classList.add('d-none');
+
+            const loadingText = document.querySelector('#loadingSpinner p');
+            if (loadingText) {
+                if (currentMode === 'city' && currentCity) {
+                    loadingText.textContent = `Получаем погоду для ${currentCity}...`;
+                } else if (currentMode === 'gps') {
+                    loadingText.textContent = 'Определяем ваше местоположение по GPS...';
+                } else {
+                    loadingText.textContent = 'Определяем ваше местоположение...';
+                }
+            }
+        }
+
+        function showError(message) {
+            document.getElementById('loadingSpinner').classList.add('d-none');
+            document.getElementById('weatherInfo').style.display = 'none';
+
+            const errorElement = document.getElementById('weatherError');
+            errorElement.innerHTML = `
+                <h5><i class="bi bi-exclamation-triangle"></i> Ошибка</h5>
+                <p>${message}</p>
+                ${message.includes('API ключ') ?
+                    '<p><a href="https://openweathermap.org/api" target="_blank" class="btn btn-sm btn-outline-primary mt-2">Получить API ключ</a></p>' :
+                    ''}
+            `;
+            errorElement.classList.remove('d-none');
+        }
+
+        window.addEventListener('popstate', function(event) {
+            const urlParams = new URLSearchParams(window.location.search);
+            const cityFromUrl = urlParams.get('city');
+
+            if (cityFromUrl && cityFromUrl.trim() !== '') {
+                getWeatherByCity(cityFromUrl);
+            } else {
+                getWeatherByIp();
+            }
+        });
+    </script>
+
+    <style>
+
+        .bold-text {
+            font-weight: 700;
+        }
+
+        #weatherIcon {
+            display: block;
+            margin: 0 auto 1rem auto;
+        }
+
+        .source-info {
+            font-size: 0.8rem;
+            color: #6c757d;
+        }
+
+
+        .country-flag {
+            width: 20px;
+            height: 16px;
+            vertical-align: middle;
+            margin-left: 5px;
+            display: inline-block;
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            border-radius: 2px;
+            object-fit: cover;
+        }
+
+        [data-bs-theme="dark"] .country-flag {
+            border-color: rgba(255, 255, 255, 0.2);
+            box-shadow: 0 0 2px rgba(255, 255, 255, 0.1);
+        }
+    </style>
+}

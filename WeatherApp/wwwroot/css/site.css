@@ -1,0 +1,495 @@
+/* ну тут короче основа основ и прочий хлам который нужен */
+:root {
+	--primary-color: #0d6efd;
+	--secondary-color: #6c757d;
+	--success-color: #198754;
+	--danger-color: #dc3545;
+	--warning-color: #ffc107;
+	--info-color: #0dcaf0;
+	--light-color: #d0d0d0;
+	--dark-color: #212529;
+	--card-bg-light: #e2e2e2;
+	--card-body-bg-light: #dcdcdc; 
+	--card-border-light: #e1e5eb;
+	--bs-body-bg: #e8e8e8;
+}
+
+.card {
+	border: 1px solid var(--card-border-light);
+	background-color: var(--card-bg-light);
+	border-radius: var(--border-radius);
+	box-shadow: 0 4px 12px var(--card-shadow-light);
+}
+
+	.card .card-body {
+		background-color: var(--card-body-bg-light);
+		border-radius: 0 0 var(--border-radius) var(--border-radius);
+	}
+
+.card-header {
+	background-color: var(--card-header-bg-light);
+	border-bottom: 1px solid var(--card-border-light);
+}
+
+[data-bs-theme="dark"] {
+	--primary-color: #6ea8fe;
+	--secondary-color: #adb5bd;
+	--light-color: #1e1e1e;
+	--dark-color: #e0e0e0;
+}
+
+	[data-bs-theme="dark"] .card {
+		border-color: var(--card-border-dark);
+		background-color: var(--card-bg-dark);
+		box-shadow: 0 4px 12px var(--card-shadow-dark);
+	}
+
+		[data-bs-theme="dark"] .card .card-body {
+			background-color: var(--card-body-bg-dark);
+		}
+
+	[data-bs-theme="dark"] .card-header {
+		background-color: var(--card-header-bg-dark);
+		border-bottom-color: var(--card-border-dark);
+	}
+
+body {
+	background-color: var(--bs-body-bg);
+	color: var(--bs-body-color);
+	transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+
+.weather-container {
+	padding: 20px;
+}
+/* этава нам ненадо
+.card {
+	box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+	border: none;
+	transition: all 0.3s ease;
+}*/
+
+[data-bs-theme="dark"] .card {
+	box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+
+.navbar {
+	transition: background-color 0.3s ease;
+}
+
+
+.footer {
+	transition: background-color 0.3s ease;
+}
+
+.btn {
+	transition: all 0.3s ease;
+}
+
+@keyframes fadeIn {
+	from {
+		opacity: 0;
+	}
+
+	to {
+		opacity: 1;
+	}
+}
+
+.fade-in {
+	animation: fadeIn 0.5s ease-in;
+}
+
+@media (max-width: 768px) {
+	.weather-container {
+		padding: 10px;
+	}
+
+	.card {
+		margin-bottom: 15px;
+	}
+}
+
+.temp-cold {
+	color: #1E90FF;
+}
+
+.temp-cool {
+	color: #4169E1;
+}
+
+.temp-mild {
+	color: #32CD32;
+}
+
+.temp-warm {
+	color: #FFA500;
+}
+
+.temp-hot {
+	color: #FF4500;
+}
+
+:root[data-bs-theme="dark"] {
+	--bs-body-bg: #121212;
+	--bs-body-color: #e0e0e0;
+	--bs-card-bg: #1e1e1e;
+	--bs-card-color: #e0e0e0;
+	--bs-border-color: #2d2d2d;
+	--bs-navbar-bg: #1a1a1a;
+	--bs-footer-bg: #1a1a1a;
+}
+
+[data-bs-theme="dark"] .navbar {
+	background-color: var(--bs-navbar-bg) !important;
+}
+
+[data-bs-theme="dark"] .navbar-brand,
+[data-bs-theme="dark"] .nav-link {
+	color: #e0e0e0 !important;
+}
+
+	[data-bs-theme="dark"] .nav-link:hover {
+		color: #ffffff !important;
+	}
+
+[data-bs-theme="dark"] .card {
+	background-color: var(--bs-card-bg);
+	color: var(--bs-card-color);
+	border-color: var(--bs-border-color);
+}
+
+[data-bs-theme="dark"] .card-header {
+	background-color: rgba(0, 0, 0, 0.2);
+	border-bottom-color: var(--bs-border-color);
+}
+
+[data-bs-theme="dark"] .btn-outline-primary {
+	border-color: #0d6efd;
+	color: #0d6efd;
+}
+
+	[data-bs-theme="dark"] .btn-outline-primary:hover {
+		background-color: #0d6efd;
+		color: white;
+	}
+
+[data-bs-theme="dark"] .footer {
+	background-color: var(--bs-footer-bg) !important;
+	color: #adb5bd;
+}
+
+[data-bs-theme="dark"] .border-bottom,
+[data-bs-theme="dark"] .border-top {
+	border-color: var(--bs-border-color) !important;
+}
+
+[data-bs-theme="dark"] .table {
+	color: #e0e0e0;
+}
+
+[data-bs-theme="dark"] .table-bordered {
+	border-color: var(--bs-border-color);
+}
+
+	[data-bs-theme="dark"] .table-bordered th,
+	[data-bs-theme="dark"] .table-bordered td {
+		border-color: var(--bs-border-color);
+	}
+
+[data-bs-theme="dark"] .alert {
+	background-color: rgba(255, 255, 255, 0.1);
+	border-color: rgba(255, 255, 255, 0.2);
+	color: #e0e0e0;
+}
+
+[data-bs-theme="dark"] .alert-danger {
+	background-color: rgba(220, 53, 69, 0.2);
+	border-color: rgba(220, 53, 69, 0.3);
+	color: #f8d7da;
+}
+
+[data-bs-theme="dark"] .alert-success {
+	background-color: rgba(25, 135, 84, 0.2);
+	border-color: rgba(25, 135, 84, 0.3);
+	color: #d1e7dd;
+}
+
+[data-bs-theme="dark"] .form-control {
+	background-color: rgba(255, 255, 255, 0.1);
+	border-color: rgba(255, 255, 255, 0.3);
+	color: #e0e0e0;
+}
+
+	[data-bs-theme="dark"] .form-control:focus {
+		background-color: rgba(255, 255, 255, 0.15);
+		border-color: #0d6efd;
+		color: #ffffff;
+	}
+
+[data-bs-theme="dark"] .form-check-input {
+	background-color: rgba(255, 255, 255, 0.1);
+	border-color: rgba(255, 255, 255, 0.3);
+}
+
+	[data-bs-theme="dark"] .form-check-input:checked {
+		background-color: #0d6efd;
+		border-color: #0d6efd;
+	}
+
+[data-bs-theme="dark"] .spinner-border {
+	color: #0d6efd;
+}
+
+[data-bs-theme="dark"] .text-muted {
+	color: #8a8a8a !important;
+}
+
+[data-bs-theme="dark"] .text-primary {
+	color: #6ea8fe !important;
+}
+
+[data-bs-theme="dark"] .form-check-label {
+	color: #e0e0e0;
+}
+
+[data-bs-theme="dark"] .bi {
+	filter: brightness(0.9);
+}
+
+[data-bs-theme="dark"] #temperature {
+	color: inherit; 
+}
+
+
+* {
+	transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+
+@media (prefers-color-scheme: dark) {
+	: root:not([data-bs-theme]) {
+		--bs-body-bg: #121212;
+		--bs-body-color: #e0e0e0;
+	}
+}
+
+
+.form-check-input {
+	width: 3em;
+	height: 1.5em;
+}
+
+	.form-check-input:checked {
+		background-color: #0d6efd;
+		border-color: #0d6efd;
+	}
+
+#themeIcon {
+	font-size: 1.2rem;
+	margin-right: 0.5rem;
+}
+
+#weatherIcon {
+	display: block !important;
+	margin: 0 auto 1rem auto !important;
+	max-width: 100px;
+	max-height: 100px;
+}
+
+.bold-text {
+	font-weight: bold;
+}
+
+.app-footer {
+	width: 100%;
+	padding: 15px 0;
+}
+
+.footer-content {
+	max-width: 900px; 
+	margin: 0 auto; 
+	text-align: center;
+	font-size: 0.95rem;
+}
+
+@media (max-width: 600px) {
+	.footer-content {
+		padding: 0 10px;
+		font-size: 0.9rem;
+	}
+}
+
+.search-form {
+	max-width: 300px;
+}
+
+	.search-form .input-group {
+		border-radius: 20px;
+		overflow: hidden;
+	}
+
+	.search-form .form-control {
+		border-radius: 20px 0 0 20px;
+		border: 1px solid #dee2e6;
+		border-right: none;
+		padding-left: 15px;
+	}
+
+	.search-form .btn {
+		border-radius: 0 20px 20px 0;
+		padding: 0.375rem 1rem;
+	}
+
+[data-bs-theme="dark"] .search-form .form-control {
+	background-color: rgba(255, 255, 255, 0.1);
+	border-color: rgba(255, 255, 255, 0.2);
+	color: #e0e0e0;
+}
+
+	[data-bs-theme="dark"] .search-form .form-control::placeholder {
+		color: #adb5bd;
+	}
+
+	[data-bs-theme="dark"] .search-form .form-control:focus {
+		background-color: rgba(255, 255, 255, 0.15);
+		border-color: #0d6efd;
+		color: #ffffff;
+		box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+	}
+
+
+@media (max-width: 992px) {
+	.search-form {
+		max-width: 250px;
+	}
+}
+
+@media (max-width: 768px) {
+	.search-form {
+		max-width: 200px;
+	}
+
+		.search-form .form-control {
+			padding-left: 10px;
+			font-size: 0.9rem;
+		}
+}
+
+@media (max-width: 576px) {
+	.search-form {
+		max-width: 100%;
+		margin: 10px 0;
+	}
+
+	.navbar-collapse {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.navbar-nav {
+		margin-bottom: 10px;
+	}
+
+	.search-form {
+		order: 2;
+		width: 100%;
+	}
+
+	.theme-switch-container {
+		order: 3;
+		margin-top: 10px;
+	}
+}
+
+
+.navbar-toggler {
+	border: 1px solid rgba(0, 0, 0, 0.1);
+	padding: 0.25rem 0.5rem;
+	font-size: 1.25rem;
+	line-height: 1;
+	background-color: transparent;
+	transition: all 0.3s ease;
+}
+
+	.navbar-toggler:hover {
+		border-color: rgba(0, 0, 0, 0.3);
+		transform: scale(1.05);
+	}
+
+	.navbar-toggler:focus {
+		box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+		outline: none;
+	}
+
+/* на момент написания вот этого у меня было 4 утра */
+[data-bs-theme="light"] .navbar-toggler {
+	border-color: rgba(0, 0, 0, 0.1);
+}
+
+[data-bs-theme="light"] .navbar-toggler-icon {
+	background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(0, 0, 0, 0.55)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+[data-bs-theme="light"] .navbar-toggler:hover .navbar-toggler-icon {
+	background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(0, 0, 0, 0.7)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+
+[data-bs-theme="dark"] .navbar-toggler {
+	border-color: rgba(255, 255, 255, 0.2);
+	background-color: rgba(255, 255, 255, 0.05);
+}
+
+	[data-bs-theme="dark"] .navbar-toggler:hover {
+		border-color: rgba(255, 255, 255, 0.4);
+		background-color: rgba(255, 255, 255, 0.1);
+	}
+
+[data-bs-theme="dark"] .navbar-toggler-icon {
+	background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 255, 255, 0.7)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+[data-bs-theme="dark"] .navbar-toggler:hover .navbar-toggler-icon {
+	background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 255, 255, 0.9)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+
+.navbar-toggler.collapsed .navbar-toggler-icon {
+	transition: transform 0.3s ease;
+}
+
+.navbar-toggler:not(.collapsed) .navbar-toggler-icon {
+	animation: rotateIcon 0.5s ease;
+}
+
+@keyframes rotateIcon {
+	0% {
+		transform: rotate(0deg);
+	}
+
+	100% {
+		transform: rotate(180deg);
+	}
+}
+
+@media (max-width: 576px) {
+	.navbar-toggler {
+		padding: 0.2rem 0.4rem;
+	}
+
+	.navbar-toggler-icon {
+		width: 1.2em;
+		height: 1.2em;
+	}
+}
+
+.navbar-toggler:active {
+	transform: scale(0.95);
+}
+
+[data-bs-theme="dark"] .navbar-toggler:focus {
+	box-shadow: 0 0 0 0.25rem rgba(110, 168, 254, 0.5);
+}

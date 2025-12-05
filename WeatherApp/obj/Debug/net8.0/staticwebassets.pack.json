@@ -1,0 +1,1265 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\WeatherApp.bundle.scp.css",
+      "PackagePath": "staticwebassets\\WeatherApp.7luu4ywzy2.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ad.png",
+      "PackagePath": "staticwebassets\\flags\\ad.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ae.png",
+      "PackagePath": "staticwebassets\\flags\\ae.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\af.png",
+      "PackagePath": "staticwebassets\\flags\\af.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ag.png",
+      "PackagePath": "staticwebassets\\flags\\ag.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ai.png",
+      "PackagePath": "staticwebassets\\flags\\ai.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\al.png",
+      "PackagePath": "staticwebassets\\flags\\al.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\am.png",
+      "PackagePath": "staticwebassets\\flags\\am.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\an.png",
+      "PackagePath": "staticwebassets\\flags\\an.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ao.png",
+      "PackagePath": "staticwebassets\\flags\\ao.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ar.png",
+      "PackagePath": "staticwebassets\\flags\\ar.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\as.png",
+      "PackagePath": "staticwebassets\\flags\\as.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\at.png",
+      "PackagePath": "staticwebassets\\flags\\at.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\au.png",
+      "PackagePath": "staticwebassets\\flags\\au.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\aw.png",
+      "PackagePath": "staticwebassets\\flags\\aw.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ax.png",
+      "PackagePath": "staticwebassets\\flags\\ax.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\az.png",
+      "PackagePath": "staticwebassets\\flags\\az.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ba.png",
+      "PackagePath": "staticwebassets\\flags\\ba.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\bb.png",
+      "PackagePath": "staticwebassets\\flags\\bb.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\bd.png",
+      "PackagePath": "staticwebassets\\flags\\bd.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\be.png",
+      "PackagePath": "staticwebassets\\flags\\be.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\bf.png",
+      "PackagePath": "staticwebassets\\flags\\bf.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\bg.png",
+      "PackagePath": "staticwebassets\\flags\\bg.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\bh.png",
+      "PackagePath": "staticwebassets\\flags\\bh.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\bi.png",
+      "PackagePath": "staticwebassets\\flags\\bi.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\bj.png",
+      "PackagePath": "staticwebassets\\flags\\bj.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\bm.png",
+      "PackagePath": "staticwebassets\\flags\\bm.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\bn.png",
+      "PackagePath": "staticwebassets\\flags\\bn.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\bo.png",
+      "PackagePath": "staticwebassets\\flags\\bo.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\br.png",
+      "PackagePath": "staticwebassets\\flags\\br.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\bs.png",
+      "PackagePath": "staticwebassets\\flags\\bs.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\bt.png",
+      "PackagePath": "staticwebassets\\flags\\bt.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\bv.png",
+      "PackagePath": "staticwebassets\\flags\\bv.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\bw.png",
+      "PackagePath": "staticwebassets\\flags\\bw.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\by.png",
+      "PackagePath": "staticwebassets\\flags\\by.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\bz.png",
+      "PackagePath": "staticwebassets\\flags\\bz.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ca.png",
+      "PackagePath": "staticwebassets\\flags\\ca.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\catalonia.png",
+      "PackagePath": "staticwebassets\\flags\\catalonia.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\cc.png",
+      "PackagePath": "staticwebassets\\flags\\cc.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\cd.png",
+      "PackagePath": "staticwebassets\\flags\\cd.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\cf.png",
+      "PackagePath": "staticwebassets\\flags\\cf.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\cg.png",
+      "PackagePath": "staticwebassets\\flags\\cg.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ch.png",
+      "PackagePath": "staticwebassets\\flags\\ch.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ci.png",
+      "PackagePath": "staticwebassets\\flags\\ci.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ck.png",
+      "PackagePath": "staticwebassets\\flags\\ck.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\cl.png",
+      "PackagePath": "staticwebassets\\flags\\cl.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\cm.png",
+      "PackagePath": "staticwebassets\\flags\\cm.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\cn.png",
+      "PackagePath": "staticwebassets\\flags\\cn.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\co.png",
+      "PackagePath": "staticwebassets\\flags\\co.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\cr.png",
+      "PackagePath": "staticwebassets\\flags\\cr.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\cs.png",
+      "PackagePath": "staticwebassets\\flags\\cs.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\cu.png",
+      "PackagePath": "staticwebassets\\flags\\cu.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\cv.png",
+      "PackagePath": "staticwebassets\\flags\\cv.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\cx.png",
+      "PackagePath": "staticwebassets\\flags\\cx.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\cy.png",
+      "PackagePath": "staticwebassets\\flags\\cy.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\cz.png",
+      "PackagePath": "staticwebassets\\flags\\cz.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\de.png",
+      "PackagePath": "staticwebassets\\flags\\de.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\dj.png",
+      "PackagePath": "staticwebassets\\flags\\dj.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\dk.png",
+      "PackagePath": "staticwebassets\\flags\\dk.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\dm.png",
+      "PackagePath": "staticwebassets\\flags\\dm.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\do.png",
+      "PackagePath": "staticwebassets\\flags\\do.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\dz.png",
+      "PackagePath": "staticwebassets\\flags\\dz.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ec.png",
+      "PackagePath": "staticwebassets\\flags\\ec.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ee.png",
+      "PackagePath": "staticwebassets\\flags\\ee.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\eg.png",
+      "PackagePath": "staticwebassets\\flags\\eg.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\eh.png",
+      "PackagePath": "staticwebassets\\flags\\eh.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\england.png",
+      "PackagePath": "staticwebassets\\flags\\england.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\er.png",
+      "PackagePath": "staticwebassets\\flags\\er.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\es.png",
+      "PackagePath": "staticwebassets\\flags\\es.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\et.png",
+      "PackagePath": "staticwebassets\\flags\\et.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\europeanunion.png",
+      "PackagePath": "staticwebassets\\flags\\europeanunion.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\fam.png",
+      "PackagePath": "staticwebassets\\flags\\fam.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\fi.png",
+      "PackagePath": "staticwebassets\\flags\\fi.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\fj.png",
+      "PackagePath": "staticwebassets\\flags\\fj.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\fk.png",
+      "PackagePath": "staticwebassets\\flags\\fk.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\fm.png",
+      "PackagePath": "staticwebassets\\flags\\fm.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\fo.png",
+      "PackagePath": "staticwebassets\\flags\\fo.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\fr.png",
+      "PackagePath": "staticwebassets\\flags\\fr.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ga.png",
+      "PackagePath": "staticwebassets\\flags\\ga.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\gb.png",
+      "PackagePath": "staticwebassets\\flags\\gb.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\gd.png",
+      "PackagePath": "staticwebassets\\flags\\gd.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ge.png",
+      "PackagePath": "staticwebassets\\flags\\ge.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\gf.png",
+      "PackagePath": "staticwebassets\\flags\\gf.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\gg.png",
+      "PackagePath": "staticwebassets\\flags\\gg.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\gh.png",
+      "PackagePath": "staticwebassets\\flags\\gh.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\gi.png",
+      "PackagePath": "staticwebassets\\flags\\gi.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\gl.png",
+      "PackagePath": "staticwebassets\\flags\\gl.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\gm.png",
+      "PackagePath": "staticwebassets\\flags\\gm.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\gn.png",
+      "PackagePath": "staticwebassets\\flags\\gn.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\gp.png",
+      "PackagePath": "staticwebassets\\flags\\gp.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\gq.png",
+      "PackagePath": "staticwebassets\\flags\\gq.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\gr.png",
+      "PackagePath": "staticwebassets\\flags\\gr.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\gs.png",
+      "PackagePath": "staticwebassets\\flags\\gs.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\gt.png",
+      "PackagePath": "staticwebassets\\flags\\gt.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\gu.png",
+      "PackagePath": "staticwebassets\\flags\\gu.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\gw.png",
+      "PackagePath": "staticwebassets\\flags\\gw.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\gy.png",
+      "PackagePath": "staticwebassets\\flags\\gy.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\hk.png",
+      "PackagePath": "staticwebassets\\flags\\hk.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\hm.png",
+      "PackagePath": "staticwebassets\\flags\\hm.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\hn.png",
+      "PackagePath": "staticwebassets\\flags\\hn.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\hr.png",
+      "PackagePath": "staticwebassets\\flags\\hr.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ht.png",
+      "PackagePath": "staticwebassets\\flags\\ht.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\hu.png",
+      "PackagePath": "staticwebassets\\flags\\hu.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\id.png",
+      "PackagePath": "staticwebassets\\flags\\id.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ie.png",
+      "PackagePath": "staticwebassets\\flags\\ie.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\il.png",
+      "PackagePath": "staticwebassets\\flags\\il.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\in.png",
+      "PackagePath": "staticwebassets\\flags\\in.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\io.png",
+      "PackagePath": "staticwebassets\\flags\\io.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\iq.png",
+      "PackagePath": "staticwebassets\\flags\\iq.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ir.png",
+      "PackagePath": "staticwebassets\\flags\\ir.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\is.png",
+      "PackagePath": "staticwebassets\\flags\\is.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\it.png",
+      "PackagePath": "staticwebassets\\flags\\it.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\je.png",
+      "PackagePath": "staticwebassets\\flags\\je.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\jm.png",
+      "PackagePath": "staticwebassets\\flags\\jm.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\jo.png",
+      "PackagePath": "staticwebassets\\flags\\jo.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\jp.png",
+      "PackagePath": "staticwebassets\\flags\\jp.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ke.png",
+      "PackagePath": "staticwebassets\\flags\\ke.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\kg.png",
+      "PackagePath": "staticwebassets\\flags\\kg.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\kh.png",
+      "PackagePath": "staticwebassets\\flags\\kh.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ki.png",
+      "PackagePath": "staticwebassets\\flags\\ki.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\km.png",
+      "PackagePath": "staticwebassets\\flags\\km.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\kn.png",
+      "PackagePath": "staticwebassets\\flags\\kn.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\kp.png",
+      "PackagePath": "staticwebassets\\flags\\kp.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\kr.png",
+      "PackagePath": "staticwebassets\\flags\\kr.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\kw.png",
+      "PackagePath": "staticwebassets\\flags\\kw.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ky.png",
+      "PackagePath": "staticwebassets\\flags\\ky.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\kz.png",
+      "PackagePath": "staticwebassets\\flags\\kz.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\la.png",
+      "PackagePath": "staticwebassets\\flags\\la.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\lb.png",
+      "PackagePath": "staticwebassets\\flags\\lb.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\lc.png",
+      "PackagePath": "staticwebassets\\flags\\lc.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\li.png",
+      "PackagePath": "staticwebassets\\flags\\li.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\lk.png",
+      "PackagePath": "staticwebassets\\flags\\lk.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\lr.png",
+      "PackagePath": "staticwebassets\\flags\\lr.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ls.png",
+      "PackagePath": "staticwebassets\\flags\\ls.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\lt.png",
+      "PackagePath": "staticwebassets\\flags\\lt.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\lu.png",
+      "PackagePath": "staticwebassets\\flags\\lu.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\lv.png",
+      "PackagePath": "staticwebassets\\flags\\lv.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ly.png",
+      "PackagePath": "staticwebassets\\flags\\ly.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ma.png",
+      "PackagePath": "staticwebassets\\flags\\ma.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\mc.png",
+      "PackagePath": "staticwebassets\\flags\\mc.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\md.png",
+      "PackagePath": "staticwebassets\\flags\\md.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\me.png",
+      "PackagePath": "staticwebassets\\flags\\me.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\mg.png",
+      "PackagePath": "staticwebassets\\flags\\mg.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\mh.png",
+      "PackagePath": "staticwebassets\\flags\\mh.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\mk.png",
+      "PackagePath": "staticwebassets\\flags\\mk.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ml.png",
+      "PackagePath": "staticwebassets\\flags\\ml.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\mm.png",
+      "PackagePath": "staticwebassets\\flags\\mm.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\mn.png",
+      "PackagePath": "staticwebassets\\flags\\mn.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\mo.png",
+      "PackagePath": "staticwebassets\\flags\\mo.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\mp.png",
+      "PackagePath": "staticwebassets\\flags\\mp.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\mq.png",
+      "PackagePath": "staticwebassets\\flags\\mq.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\mr.png",
+      "PackagePath": "staticwebassets\\flags\\mr.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ms.png",
+      "PackagePath": "staticwebassets\\flags\\ms.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\mt.png",
+      "PackagePath": "staticwebassets\\flags\\mt.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\mu.png",
+      "PackagePath": "staticwebassets\\flags\\mu.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\mv.png",
+      "PackagePath": "staticwebassets\\flags\\mv.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\mw.png",
+      "PackagePath": "staticwebassets\\flags\\mw.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\mx.png",
+      "PackagePath": "staticwebassets\\flags\\mx.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\my.png",
+      "PackagePath": "staticwebassets\\flags\\my.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\mz.png",
+      "PackagePath": "staticwebassets\\flags\\mz.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\na.png",
+      "PackagePath": "staticwebassets\\flags\\na.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\nc.png",
+      "PackagePath": "staticwebassets\\flags\\nc.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ne.png",
+      "PackagePath": "staticwebassets\\flags\\ne.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\nf.png",
+      "PackagePath": "staticwebassets\\flags\\nf.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ng.png",
+      "PackagePath": "staticwebassets\\flags\\ng.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ni.png",
+      "PackagePath": "staticwebassets\\flags\\ni.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\nl.png",
+      "PackagePath": "staticwebassets\\flags\\nl.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\no.png",
+      "PackagePath": "staticwebassets\\flags\\no.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\np.png",
+      "PackagePath": "staticwebassets\\flags\\np.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\nr.png",
+      "PackagePath": "staticwebassets\\flags\\nr.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\nu.png",
+      "PackagePath": "staticwebassets\\flags\\nu.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\nz.png",
+      "PackagePath": "staticwebassets\\flags\\nz.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\om.png",
+      "PackagePath": "staticwebassets\\flags\\om.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\pa.png",
+      "PackagePath": "staticwebassets\\flags\\pa.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\pe.png",
+      "PackagePath": "staticwebassets\\flags\\pe.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\pf.png",
+      "PackagePath": "staticwebassets\\flags\\pf.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\pg.png",
+      "PackagePath": "staticwebassets\\flags\\pg.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ph.png",
+      "PackagePath": "staticwebassets\\flags\\ph.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\pk.png",
+      "PackagePath": "staticwebassets\\flags\\pk.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\pl.png",
+      "PackagePath": "staticwebassets\\flags\\pl.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\pm.png",
+      "PackagePath": "staticwebassets\\flags\\pm.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\pn.png",
+      "PackagePath": "staticwebassets\\flags\\pn.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\pr.png",
+      "PackagePath": "staticwebassets\\flags\\pr.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ps.png",
+      "PackagePath": "staticwebassets\\flags\\ps.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\pt.png",
+      "PackagePath": "staticwebassets\\flags\\pt.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\pw.png",
+      "PackagePath": "staticwebassets\\flags\\pw.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\py.png",
+      "PackagePath": "staticwebassets\\flags\\py.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\qa.png",
+      "PackagePath": "staticwebassets\\flags\\qa.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\re.png",
+      "PackagePath": "staticwebassets\\flags\\re.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ro.png",
+      "PackagePath": "staticwebassets\\flags\\ro.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\rs.png",
+      "PackagePath": "staticwebassets\\flags\\rs.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ru.png",
+      "PackagePath": "staticwebassets\\flags\\ru.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\rw.png",
+      "PackagePath": "staticwebassets\\flags\\rw.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\sa.png",
+      "PackagePath": "staticwebassets\\flags\\sa.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\sb.png",
+      "PackagePath": "staticwebassets\\flags\\sb.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\sc.png",
+      "PackagePath": "staticwebassets\\flags\\sc.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\scotland.png",
+      "PackagePath": "staticwebassets\\flags\\scotland.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\sd.png",
+      "PackagePath": "staticwebassets\\flags\\sd.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\se.png",
+      "PackagePath": "staticwebassets\\flags\\se.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\sg.png",
+      "PackagePath": "staticwebassets\\flags\\sg.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\sh.png",
+      "PackagePath": "staticwebassets\\flags\\sh.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\si.png",
+      "PackagePath": "staticwebassets\\flags\\si.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\sj.png",
+      "PackagePath": "staticwebassets\\flags\\sj.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\sk.png",
+      "PackagePath": "staticwebassets\\flags\\sk.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\sl.png",
+      "PackagePath": "staticwebassets\\flags\\sl.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\sm.png",
+      "PackagePath": "staticwebassets\\flags\\sm.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\sn.png",
+      "PackagePath": "staticwebassets\\flags\\sn.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\so.png",
+      "PackagePath": "staticwebassets\\flags\\so.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\sr.png",
+      "PackagePath": "staticwebassets\\flags\\sr.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\st.png",
+      "PackagePath": "staticwebassets\\flags\\st.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\sv.png",
+      "PackagePath": "staticwebassets\\flags\\sv.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\sy.png",
+      "PackagePath": "staticwebassets\\flags\\sy.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\sz.png",
+      "PackagePath": "staticwebassets\\flags\\sz.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\tc.png",
+      "PackagePath": "staticwebassets\\flags\\tc.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\td.png",
+      "PackagePath": "staticwebassets\\flags\\td.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\tf.png",
+      "PackagePath": "staticwebassets\\flags\\tf.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\tg.png",
+      "PackagePath": "staticwebassets\\flags\\tg.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\th.png",
+      "PackagePath": "staticwebassets\\flags\\th.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\tj.png",
+      "PackagePath": "staticwebassets\\flags\\tj.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\tk.png",
+      "PackagePath": "staticwebassets\\flags\\tk.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\tl.png",
+      "PackagePath": "staticwebassets\\flags\\tl.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\tm.png",
+      "PackagePath": "staticwebassets\\flags\\tm.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\tn.png",
+      "PackagePath": "staticwebassets\\flags\\tn.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\to.png",
+      "PackagePath": "staticwebassets\\flags\\to.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\tr.png",
+      "PackagePath": "staticwebassets\\flags\\tr.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\tt.png",
+      "PackagePath": "staticwebassets\\flags\\tt.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\tv.png",
+      "PackagePath": "staticwebassets\\flags\\tv.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\tw.png",
+      "PackagePath": "staticwebassets\\flags\\tw.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\tz.png",
+      "PackagePath": "staticwebassets\\flags\\tz.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ua.png",
+      "PackagePath": "staticwebassets\\flags\\ua.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ug.png",
+      "PackagePath": "staticwebassets\\flags\\ug.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\um.png",
+      "PackagePath": "staticwebassets\\flags\\um.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\us.png",
+      "PackagePath": "staticwebassets\\flags\\us.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\uy.png",
+      "PackagePath": "staticwebassets\\flags\\uy.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\uz.png",
+      "PackagePath": "staticwebassets\\flags\\uz.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\va.png",
+      "PackagePath": "staticwebassets\\flags\\va.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\vc.png",
+      "PackagePath": "staticwebassets\\flags\\vc.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ve.png",
+      "PackagePath": "staticwebassets\\flags\\ve.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\vg.png",
+      "PackagePath": "staticwebassets\\flags\\vg.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\vi.png",
+      "PackagePath": "staticwebassets\\flags\\vi.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\vn.png",
+      "PackagePath": "staticwebassets\\flags\\vn.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\vu.png",
+      "PackagePath": "staticwebassets\\flags\\vu.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\wales.png",
+      "PackagePath": "staticwebassets\\flags\\wales.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\wf.png",
+      "PackagePath": "staticwebassets\\flags\\wf.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ws.png",
+      "PackagePath": "staticwebassets\\flags\\ws.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\ye.png",
+      "PackagePath": "staticwebassets\\flags\\ye.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\yt.png",
+      "PackagePath": "staticwebassets\\flags\\yt.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\za.png",
+      "PackagePath": "staticwebassets\\flags\\za.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\zm.png",
+      "PackagePath": "staticwebassets\\flags\\zm.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\flags\\zw.png",
+      "PackagePath": "staticwebassets\\flags\\zw.png"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\User\\Desktop\\PP\\WeatherApp\\WeatherApp\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.WeatherApp.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.WeatherApp.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.WeatherApp.props",
+      "PackagePath": "build\\WeatherApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.WeatherApp.props",
+      "PackagePath": "buildMultiTargeting\\WeatherApp.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.WeatherApp.props",
+      "PackagePath": "buildTransitive\\WeatherApp.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

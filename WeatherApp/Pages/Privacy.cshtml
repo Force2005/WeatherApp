@@ -1,0 +1,736 @@
+﻿@page
+@model PrivacyModel
+@{
+    ViewData["Title"] = "Документация";
+}
+
+<div class="documentation-container">
+    <h1 class="display-4 mb-4">@ViewData["Title"]</h1>
+
+    <div class="row">
+        <div class="col-lg-3 d-none d-lg-block">
+            <div class="sticky-top" style="top: 20px;">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="mb-0">Содержание</h5>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="list-group list-group-flush">
+                            <a href="#overview" class="list-group-item list-group-item-action">Обзор</a>
+                            <a href="#features" class="list-group-item list-group-item-action">Возможности</a>
+                            <a href="#usage" class="list-group-item list-group-item-action">Использование</a>
+                            <a href="#weather-data" class="list-group-item list-group-item-action">Данные о погоде</a>
+                            <a href="#themes" class="list-group-item list-group-item-action">Темы оформления</a>
+                            <a href="#search" class="list-group-item list-group-item-action">Поиск по городам</a>
+                            <a href="#flags" class="list-group-item list-group-item-action">Флаги стран</a>
+                            <a href="#technical" class="list-group-item list-group-item-action">Технические детали</a>
+                            <a href="#api" class="list-group-item list-group-item-action">Настройка API</a>
+                            <a href="#faq" class="list-group-item list-group-item-action">Частые вопросы</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-9">
+            <div class="card mb-4" id="overview">
+                <div class="card-header">
+                    <h2 class="h4 mb-0">Обзор приложения</h2>
+                </div>
+                <div class="card-body">
+                    <p>WeatherApp - это современное веб-приложение для получения текущей погоды в любом городе мира. Приложение определяет ваше местоположение и автоматически показывает актуальные погодные условия.</p>
+
+                    <div class="alert alert-info">
+                        <i class="bi bi-info-circle me-2"></i>
+                        <strong>Основные преимущества:</strong>
+                        <ul class="mb-0 mt-2">
+                            <li>Автоматическое определение местоположения</li>
+                            <li>Поддержка светлой и темной тем</li>
+                            <li>Поиск погоды в любом городе мира</li>
+                            <li>Точное определение по GPS</li>
+                            <li>Отображение флагов стран</li>
+                            <li>Адаптивный дизайн</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mb-4" id="features">
+                <div class="card-header">
+                    <h2 class="h4 mb-0">Возможности</h2>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="feature-item p-3 rounded h-100">
+                                <div class="feature-icon text-primary mb-2">
+                                    <i class="bi bi-geo-alt fs-1"></i>
+                                </div>
+                                <h4 class="h5">Автоматическое определение</h4>
+                                <p class="text-muted">Приложение автоматически определяет ваше местоположение по IP-адресу и показывает погоду в вашем городе.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="feature-item p-3 rounded h-100">
+                                <div class="feature-icon text-primary mb-2">
+                                    <i class="bi bi-search fs-1"></i>
+                                </div>
+                                <h4 class="h5">Поиск по городам</h4>
+                                <p class="text-muted">Ищите погоду в любом городе мира через поисковую строку в навигации.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="feature-item p-3 rounded h-100">
+                                <div class="feature-icon text-primary mb-2">
+                                    <i class="bi bi-brightness-high fs-1"></i>
+                                </div>
+                                <h4 class="h5">Темы оформления</h4>
+                                <p class="text-muted">Переключайтесь между светлой и темной темой. Настройки сохраняются в браузере.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <div class="feature-item p-3 rounded h-100">
+                                <div class="feature-icon text-primary mb-2">
+                                    <i class="bi bi-phone fs-1"></i>
+                                </div>
+                                <h4 class="h5">GPS определение</h4>
+                                <p class="text-muted">Используйте точное определение местоположения через GPS вашего устройства.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mb-4" id="usage">
+                <div class="card-header">
+                    <h2 class="h4 mb-0">Использование приложения</h2>
+                </div>
+                <div class="card-body">
+                    <h3 class="h5">Быстрый старт</h3>
+                    <ol>
+                        <li><strong>При загрузке страницы</strong> - приложение автоматически определяет ваш город по IP и показывает текущую погоду</li>
+                        <li><strong>Поиск города</strong> - используйте поисковую строку в верхней навигации для поиска погоды в любом городе</li>
+                        <li><strong>Точное определение</strong> - нажмите кнопку "Использовать точную геолокацию" для определения по GPS</li>
+                        <li><strong>Обновление данных</strong> - нажмите кнопку обновления для получения актуальных данных</li>
+                    </ol>
+
+                    <h3 class="h5 mt-4">Навигация</h3>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="p-3 bg-light rounded">
+                                <h6 class="mb-2"><i class="bi bi-house me-2"></i>Главная страница</h6>
+                                <p class="small text-muted mb-0">Показывает текущую погоду с возможностью поиска и обновления</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="p-3 bg-light rounded">
+                                <h6 class="mb-2"><i class="bi bi-file-text me-2"></i>Документация</h6>
+                                <p class="small text-muted mb-0">Подробное руководство по использованию приложения</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mb-4" id="weather-data">
+                <div class="card-header">
+                    <h2 class="h4 mb-0">Данные о погоде</h2>
+                </div>
+                <div class="card-body">
+                    <p>Приложение отображает следующие погодные данные:</p>
+
+                    <table class="table table-bordered">
+                        <thead class="table">
+                            <tr>
+                                <th>Параметр</th>
+                                <th>Описание</th>
+                                <th>Единицы измерения</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><i class="bi bi-thermometer-half me-2"></i>Температура</td>
+                                <td>Текущая температура воздуха</td>
+                                <td>°C</td>
+                            </tr>
+                            <tr>
+                                <td><i class="bi bi-thermometer me-2"></i>Ощущается как</td>
+                                <td>Температура с учетом влажности и ветра</td>
+                                <td>°C</td>
+                            </tr>
+                            <tr>
+                                <td><i class="bi bi-droplet me-2"></i>Влажность</td>
+                                <td>Относительная влажность воздуха</td>
+                                <td>%</td>
+                            </tr>
+                            <tr>
+                                <td><i class="bi bi-wind me-2"></i>Скорость ветра</td>
+                                <td>Скорость ветра у поверхности</td>
+                                <td>м/с</td>
+                            </tr>
+                            <tr>
+                                <td><i class="bi bi-speedometer2 me-2"></i>Давление</td>
+                                <td>Атмосферное давление</td>
+                                <td>мм рт. ст.</td>
+                            </tr>
+                            <tr>
+                                <td><i class="bi bi-cloud me-2"></i>Облачность</td>
+                                <td>Процент облачного покрова</td>
+                                <td>%</td>
+                            </tr>
+                            <tr>
+                                <td><i class="bi bi-sunrise me-2"></i>Восход солнца</td>
+                                <td>Время восхода солнца</td>
+                                <td>локальное время</td>
+                            </tr>
+                            <tr>
+                                <td><i class="bi bi-sunset me-2"></i>Закат солнца</td>
+                                <td>Время заката солнца</td>
+                                <td>локальное время</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="card mb-4" id="themes">
+                <div class="card-header">
+                    <h2 class="h4 mb-0">Темы оформления</h2>
+                </div>
+                <div class="card-body">
+                    <div class="row align-items-center mb-4">
+                        <div class="col-md-6">
+                            <div class="p-4 bg-light rounded text-center">
+                                <i class="bi bi-sun fs-1 text-warning mb-3"></i>
+                                <h5 class="mb-2">Светлая тема</h5>
+                                <p class="text-muted mb-0">Яркий и чистый интерфейс для дневного использования</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="p-4 bg-dark rounded text-center text-white">
+                                <i class="bi bi-moon fs-1 text-info mb-3"></i>
+                                <h5 class="mb-2">Темная тема</h5>
+                                <p class="text-light mb-0">Комфортный для глаз интерфейс для ночного использования</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h5>Как переключить тему:</h5>
+                    <ol>
+                        <li>Найдите переключатель темы в правой части навигационной панели</li>
+                        <li>Нажмите на переключатель для смены темы</li>
+                        <li>Тема автоматически сохранится в вашем браузере</li>
+                    </ol>
+
+                    <div class="alert alert-info">
+                        <i class="bi bi-lightbulb me-2"></i>
+                        <strong>Совет:</strong> Приложение автоматически определяет предпочитаемую тему вашей системы при первом посещении.
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mb-4" id="search">
+                <div class="card-header">
+                    <h2 class="h4 mb-0">Поиск по городам</h2>
+                </div>
+                <div class="card-body">
+                    <p>Используйте поисковую строку в навигационной панели для получения погоды в любом городе мира:</p>
+
+                    <div class="p-4 border rounded bg-light mb-4">
+                        <div class="input-group">
+                            <input type="text" class="form-control" placeholder="Введите город..." readonly>
+                            <button class="btn btn-primary" type="button" disabled>
+                                <i class="bi bi-search"></i>
+                            </button>
+                        </div>
+                        <small class="text-muted d-block mt-2">Примеры: "Москва", "London", "Tokyo", "Paris"</small>
+                    </div>
+
+                    <h5>Особенности поиска:</h5>
+                    <ul>
+                        <li><strong>Поддержка русского и английского языков</strong> - ищите города на любом языке</li>
+                        <li><strong>Автодополнение URL</strong> - при поиске URL обновляется с параметром города</li>
+                        <li><strong>Сохраняйте ссылки</strong> - вы можете поделиться ссылкой на погоду в конкретном городе</li>
+                        <li><strong>История браузера</strong> - используйте кнопки "Назад"/"Вперед" для навигации</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card mb-4" id="flags">
+                <div class="card-header">
+                    <h2 class="h4 mb-0">Флаги стран</h2>
+                </div>
+                <div class="card-body">
+                    <p>Приложение отображает флаг страны рядом с кодом страны в карточке погоды:</p>
+
+                    <div class="d-flex align-items-center justify-content-center p-4 border rounded bg-light mb-4">
+                        <span class="fs-4 me-3">Москва</span>
+                        <span class="text-muted me-2">RU</span>
+                        <img src="/flags/ru.png" alt="Флаг России" class="country-flag" style="width: 16px; height: 16px;">
+                    </div>
+
+                    <p>Флаги загружаются из локальной папки <code>wwwroot/flags/</code> в формате PNG (16x16 пикселей).</p>
+
+                    <h5>Поддерживаемые форматы:</h5>
+                    <ul>
+                        <li>Название файла соответствует коду страны в нижнем регистре (ru.png, us.png, gb.png)</li>
+                        <li>Формат: PNG с прозрачным фоном</li>
+                        <li>Размер: 16x16 пикселей</li>
+                    </ul>
+
+                    <div class="alert alert-warning">
+                        <i class="bi bi-exclamation-triangle me-2"></i>
+                        Если флаг страны отсутствует в папке, будет отображена стандартная иконка-заглушка.
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mb-4" id="technical">
+                <div class="card-header">
+                    <h2 class="h4 mb-0">Технические детали</h2>
+                </div>
+                <div class="card-body">
+                    <h5>Используемые технологии:</h5>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <ul class="list-unstyled">
+                                <li class="mb-2">
+                                    <strong>ASP.NET Core 6+</strong>
+                                    <span class="d-block text-muted small">Бэкенд-фреймворк</span>
+                                </li>
+                                <li class="mb-2">
+                                    <strong>Bootstrap 5</strong>
+                                    <span class="d-block text-muted small">CSS-фреймворк</span>
+                                </li>
+                                <li class="mb-2">
+                                    <strong>JavaScript ES6+</strong>
+                                    <span class="d-block text-muted small">Клиентские скрипты</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <ul class="list-unstyled">
+                                <li class="mb-2">
+                                    <strong>OpenWeatherMap API</strong>
+                                    <span class="d-block text-muted small">Источник погодных данных</span>
+                                </li>
+                                <li class="mb-2">
+                                    <strong>Bootstrap Icons</strong>
+                                    <span class="d-block text-muted small">Иконки интерфейса</span>
+                                </li>
+                                <li class="mb-2">
+                                    <strong>HTML5 & CSS3</strong>
+                                    <span class="d-block text-muted small">Верстка и стили</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <h5 class="mt-4">Архитектура приложения:</h5>
+                    <div class="bg-light p-3 rounded">
+                        <pre class="mb-0"><code>WeatherApp/
+├── Pages/
+│   ├── Index.cshtml          # Главная страница с погодой
+│   ├── Index.cshtml.cs       # Логика главной страницы
+│   └── Privacy.cshtml        # Страница политики конфиденциальности
+├── wwwroot/
+│   ├── css/
+│   │   └── site.css          # Основные стили приложения
+│   ├── js/
+│   │   └── site.js           # Клиентские скрипты
+│   └── flags/                # Папка с флагами стран
+│       ├── ru.png
+│       ├── us.png
+│       └── ...
+└── Program.cs                # Точка входа приложения</code></pre>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card mb-4" id="api">
+                <div class="card-header">
+                    <h2 class="h4 mb-0">Настройка API</h2>
+                </div>
+                <div class="card-body">
+                    <p>Для работы приложения требуется API ключ OpenWeatherMap:</p>
+
+                    <div class="alert alert-warning">
+                        <i class="bi bi-key me-2"></i>
+                        <strong>Важно:</strong> Без API ключа приложение будет работать в демо-режиме с тестовыми данными.
+                    </div>
+
+                    <h5>Как получить API ключ:</h5>
+                    <ol>
+                        <li>Перейдите на сайт <a href="https://openweathermap.org/api" target="_blank">OpenWeatherMap</a></li>
+                        <li>Зарегистрируйтесь и получите бесплатный API ключ (до 1000 запросов в день)</li>
+                        <li>Добавьте ключ в файл <code>appsettings.json</code>:</li>
+                    </ol>
+
+                    <div class="bg-dark text-light p-3 rounded mb-3">
+                        <pre class="mb-0"><code class="text-light">{
+  "WeatherApi": {
+    "ApiKey": "ваш_api_ключ_здесь"
+  }
+}</code></pre>
+                    </div>
+
+                    <h5 class="mt-4">Альтернативные API:</h5>
+                    <ul>
+                        <li><strong>WeatherAPI.com</strong> - 1,000,000 запросов в месяц бесплатно</li>
+                        <li><strong>Visual Crossing Weather</strong> - 1000 запросов в день бесплатно</li>
+                        <li><strong>Tomorrow.io</strong> - 500 запросов в день бесплатно</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card mb-4" id="faq">
+                <div class="card-header">
+                    <h2 class="h4 mb-0">Частые вопросы (FAQ)</h2>
+                </div>
+                <div class="card-body">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faq1">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1">
+                                    Почему не определяется мое местоположение?
+                                </button>
+                            </h2>
+                            <div id="collapse1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Проверьте разрешения браузера на доступ к геолокации. Для определения по IP может потребоваться разрешить доступ к информации о местоположении.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faq2">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2">
+                                    Как сохранить тему оформления?
+                                </button>
+                            </h2>
+                            <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Тема автоматически сохраняется в локальном хранилище браузера. При следующем посещении приложение загрузит вашу сохраненную тему.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faq3">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3">
+                                    Почему не отображается флаг страны?
+                                </button>
+                            </h2>
+                            <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Убедитесь, что файл флага существует в папке <code>wwwroot/flags/</code> и имеет правильное имя (код страны в нижнем регистре + .png).
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faq4">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4">
+                                    Как обновить данные о погоде?
+                                </button>
+                            </h2>
+                            <div id="collapse4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Нажмите кнопку обновления (иконка стрелки по кругу) в карточке погоды. Данные автоматически обновляются каждые 10 минут при использовании API OpenWeatherMap.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="faq5">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5">
+                                    Можно ли использовать приложение без интернета?
+                                </button>
+                            </h2>
+                            <div id="collapse5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Без интернета приложение может работать только в демо-режиме с тестовыми данными. Для получения реальных данных о погоде требуется подключение к интернету.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+@section Scripts {
+    <script>
+        document.querySelectorAll('.list-group-item').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 20,
+                        behavior: 'smooth'
+                    });
+                    document.querySelectorAll('.list-group-item').forEach(item => {
+                        item.classList.remove('active');
+                    });
+                    this.classList.add('active');
+                }
+            });
+        });
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('.card[id]');
+            const scrollPosition = window.scrollY + 100;
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.offsetHeight;
+                const sectionId = section.getAttribute('id');
+
+                if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+                    document.querySelectorAll('.list-group-item').forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href') === `#${sectionId}`) {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+        });
+    </script>
+
+    <style>
+
+        .documentation-container {
+            padding: 20px 0;
+            min-height: 100vh;
+        }
+
+
+        [data-bs-theme="dark"] .documentation-container {
+            background-color: var(--bs-body-bg);
+            color: var(--bs-body-color);
+        }
+
+
+            [data-bs-theme="dark"] .documentation-container .card {
+                background-color: var(--card-bg-dark);
+
+                color: var(--bs-card-color);
+            }
+
+            [data-bs-theme="dark"] .documentation-container .card-header {
+                background-color: var(--card-header-bg-dark);
+                border-bottom-color: var(--card-border-dark);
+                color: var(--bs-heading-color);
+            }
+
+
+            [data-bs-theme="dark"] .documentation-container .list-group-item {
+                background-color: var(--card-bg-dark);
+
+                color: var(--bs-body-color);
+            }
+
+                [data-bs-theme="dark"] .documentation-container .list-group-item:hover {
+                    background-color: rgba(255, 255, 255, 0.05);
+                    color: var(--bs-primary);
+                }
+
+                [data-bs-theme="dark"] .documentation-container .list-group-item.active {
+                    background-color: var(--bs-primary);
+                    border-color: var(--bs-primary);
+                    color: white;
+                }
+
+            [data-bs-theme="dark"] .documentation-container .feature-item {
+                background-color: rgba(255, 255, 255, 0.03);
+
+            }
+
+                [data-bs-theme="dark"] .documentation-container .feature-item:hover {
+                    background-color: rgba(255, 255, 255, 0.06);
+                    border-color: var(--bs-primary);
+                }
+
+            [data-bs-theme="dark"] .documentation-container .table {
+                color: var(--bs-body-color);
+
+            }
+
+                [data-bs-theme="dark"] .documentation-container .table th {
+                    background-color: rgba(0, 0, 0, 0.2);
+
+                    color: var(--bs-heading-color);
+                }
+
+                [data-bs-theme="dark"] .documentation-container .table tbody tr:hover {
+                    background-color: rgba(255, 255, 255, 0.05);
+                }
+
+            [data-bs-theme="dark"] .documentation-container .alert-info {
+                background-color: rgba(13, 110, 253, 0.15);
+                border-color: rgba(13, 110, 253, 0.3);
+                color: #a6d5fa;
+            }
+
+            [data-bs-theme="dark"] .documentation-container .alert-warning {
+                background-color: rgba(255, 193, 7, 0.15);
+                border-color: rgba(255, 193, 7, 0.3);
+                color: #ffeaa7;
+            }
+
+            [data-bs-theme="dark"] .documentation-container pre code {
+                background-color: #1a1a1a;
+                color: #e0e0e0;
+                border: 1px solid var(--card-border-dark);
+            }
+
+            [data-bs-theme="dark"] .documentation-container .bg-light {
+                background-color: rgba(255, 255, 255, 0.05) !important;
+                color: var(--bs-body-color);
+                border-color: var(--card-border-dark);
+            }
+
+            [data-bs-theme="dark"] .documentation-container .bg-dark {
+                background-color: rgba(0, 0, 0, 0.3) !important;
+                color: var(--bs-body-color);
+                border-color: var(--card-border-dark);
+            }
+
+            [data-bs-theme="dark"] .documentation-container .accordion-item {
+                background-color: var(--card-bg-dark);
+                border-color: var(--card-border-dark);
+            }
+
+            [data-bs-theme="dark"] .documentation-container .accordion-button {
+                background-color: rgba(255, 255, 255, 0.03);
+                color: var(--bs-body-color);
+            }
+
+                [data-bs-theme="dark"] .documentation-container .accordion-button:not(.collapsed) {
+                    background-color: rgba(var(--bs-primary-rgb), 0.2);
+                    color: var(--bs-primary);
+                }
+
+                [data-bs-theme="dark"] .documentation-container .accordion-button:focus {
+                    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+                    border-color: var(--bs-primary);
+                }
+
+            [data-bs-theme="dark"] .documentation-container .accordion-body {
+                background-color: rgba(255, 255, 255, 0.02);
+                color: var(--bs-body-color);
+            }
+
+            [data-bs-theme="dark"] .documentation-container .border {
+                border-color: var(--card-border-dark) !important;
+            }
+
+                [data-bs-theme="dark"] .documentation-container .border.rounded {
+                    border-color: var(--card-border-dark) !important;
+                }
+
+            [data-bs-theme="dark"] .documentation-container .text-muted {
+                color: #8a8a8a !important;
+            }
+
+            [data-bs-theme="dark"] .documentation-container .text-primary {
+                color: #6ea8fe !important;
+            }
+
+            [data-bs-theme="dark"] .documentation-container .bi {
+                filter: brightness(0.9);
+            }
+
+            [data-bs-theme="dark"] .documentation-container h1,
+            [data-bs-theme="dark"] .documentation-container h2,
+            [data-bs-theme="dark"] .documentation-container h3,
+            [data-bs-theme="dark"] .documentation-container h4,
+            [data-bs-theme="dark"] .documentation-container h5,
+            [data-bs-theme="dark"] .documentation-container h6 {
+                color: var(--bs-heading-color);
+            }
+
+        .feature-item {
+            transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+        }
+
+            .feature-item:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            }
+
+        .feature-icon {
+            transition: transform 0.3s ease;
+        }
+
+        .list-group-item.active {
+            background-color: var(--bs-primary);
+            border-color: var(--bs-primary);
+            color: white;
+        }
+
+        pre code {
+            display: block;
+            padding: 1rem;
+            overflow-x: auto;
+            background-color: #1e1e1e;
+            color: #d4d4d4;
+            border-radius: 0.375rem;
+            border: 1px solid #2d2d2d;
+        }
+
+        .card h2, .card h3, .card h4, .card h5 {
+            color: var(--bs-heading-color);
+        }
+
+        .table th {
+            background-color: var(--bs-table-bg);
+            color: var(--bs-table-color);
+            border-color: var(--bs-border-color);
+        }
+
+        .accordion-button:not(.collapsed) {
+            background-color: rgba(var(--bs-primary-rgb), 0.1);
+            color: var(--bs-primary);
+        }
+
+        [data-bs-theme="dark"] .documentation-container a:not(.btn) {
+            color: #6ea8fe;
+            text-decoration: none;
+        }
+
+            [data-bs-theme="dark"] .documentation-container a:not(.btn):hover {
+                color: #8bb9fe;
+                text-decoration: underline;
+            }
+
+        [data-bs-theme="dark"] .documentation-container .btn-outline-primary {
+            border-color: #6ea8fe;
+            color: #6ea8fe;
+        }
+
+            [data-bs-theme="dark"] .documentation-container .btn-outline-primary:hover {
+                background-color: #6ea8fe;
+                color: #121212;
+            }
+
+        [data-bs-theme="dark"] .documentation-container .input-group {
+            background-color: rgba(255, 255, 255, 0.05);
+            border-radius: 0.375rem;
+        }
+
+        [data-bs-theme="dark"] .documentation-container .form-control {
+            background-color: rgba(255, 255, 255, 0.07);
+            border-color: rgba(255, 255, 255, 0.2);
+            color: var(--bs-body-color);
+        }
+
+        [data-bs-theme="dark"] .documentation-container .country-flag {
+            border-color: rgba(255, 255, 255, 0.2);
+            box-shadow: 0 0 2px rgba(255, 255, 255, 0.1);
+        }
+
+        .documentation-container * {
+            transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+        }
+    </style>
+}
